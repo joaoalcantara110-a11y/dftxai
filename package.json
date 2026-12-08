@@ -1,0 +1,8 @@
+{
+  "name": "codev-meet-the-leader-luanda-2026",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Landing page e inscrições do Meet the Leader Luanda 2026 (CODE V Leadership School)",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node test/local-e2e.js" }
+}
