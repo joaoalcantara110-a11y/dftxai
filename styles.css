@@ -1,5 +1,5 @@
-/* Identidade CODE V: Basenji (títulos) + Inter (texto). Ficheiro oficial da Basenji: fonts/basenji.woff2 */
-@font-face{font-family:Basenji;src:url(fonts/basenji.woff2) format("woff2"),url(fonts/basenji.woff) format("woff"),url(fonts/basenji.otf) format("opentype");font-weight:100 900;font-style:normal;font-display:swap}
+/* Identidade CODE V: Basenji (títulos, se instalada no dispositivo; ficheiro oficial ainda não fornecido) + Inter (texto). */
+@font-face{font-family:Basenji;src:local("Basenji"),local("Basenji Regular");font-weight:100 900;font-display:swap}
 @font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:var(--fd);src:url(fonts/montserrat-800.woff2) format("woff2");font-weight:800;font-display:swap}
 @font-face{font-family:var(--fd);src:url(fonts/montserrat-600.woff2) format("woff2");font-weight:600;font-display:swap}

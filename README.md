@@ -8,7 +8,7 @@ no Google Sheets através de um Google Apps Script.
 - `api/inscricao.js`: valida, protege contra spam e grava via Apps Script; só confirma após gravação
 - `google-apps-script/Code.gs`: receptor na conta Google (deduplicação, anti-injecção de fórmulas, LockService)
 - `assets/codev-logo.webp`: logótipo oficial CODE V (extraído do cartaz oficial, sem IA)
-- `fonts/basenji.woff2`: **colocar aqui o ficheiro oficial e licenciado da Basenji** (ainda não incluído)
+- Basenji: ficheiro oficial ainda não fornecido; os títulos usam Montserrat (a fonte original da página). Para activar, colocar `fonts/basenji.woff2` e acrescentar `url(fonts/basenji.woff2)` ao `@font-face` em `styles.css`.
 
 ## Variáveis de ambiente (Vercel, Production)
 - `SHEETS_WEBHOOK_URL`: URL `/exec` da implementação "Aplicação Web" do Apps Script
